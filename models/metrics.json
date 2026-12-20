@@ -1,0 +1,29 @@
+{
+  "best_model": "Logistic Regression",
+  "results": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.9704035874439462,
+      "spam_precision": 1.0,
+      "spam_recall": 0.7785234899328859
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9775784753363229,
+      "spam_precision": 0.9025974025974026,
+      "spam_recall": 0.9328859060402684
+    }
+  },
+  "confusion_matrix_labels": [
+    "ham",
+    "spam"
+  ],
+  "confusion_matrix": [
+    [
+      951,
+      15
+    ],
+    [
+      10,
+      139
+    ]
+  ]
+}
